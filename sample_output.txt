@@ -1,0 +1,9 @@
+STUDENT MARKS CALCULATOR
+
+Enter marks for three subjects: 85 90 80
+
+Total = 255
+Average = 85.00
+Grade = B
+
+Program completed successfully.
