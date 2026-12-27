@@ -6,6 +6,11 @@ int main()
     float average;
 
     printf("Enter three subject marks: ");
+if (m1 < 0 || m1 > 100 || m2 < 0 || m2 > 100 || m3 < 0 || m3 > 100)
+{
+    printf("Invalid marks");
+    return 1;
+}
     scanf("%d %d %d", &m1, &m2, &m3);
 
     total = m1 + m2 + m3;
