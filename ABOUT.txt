@@ -1,0 +1,11 @@
+ABOUT THIS PROJECT
+
+Project Name: Student Marks Calculator
+
+Programming Language: C
+
+Purpose:
+This program calculates the total marks,
+average marks and grade of a student.
+
+Created for Winter Arc 2026.
