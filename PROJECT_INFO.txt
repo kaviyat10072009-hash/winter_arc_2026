@@ -1,0 +1,8 @@
+PROJECT DETAILS
+
+1. Project: Student Marks Calculator
+2. Language: C Programming
+3. Input: Three subject marks
+4. Output: Total, Average and Grade
+
+This is a simple beginner-level C project.
